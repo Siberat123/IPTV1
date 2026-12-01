@@ -1,48 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_antv.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", ANTV
-http://aflaxtv.xyz:8080/F33848/cbd9779b/165072
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_RCTI-180x180_2025_11_06_13_09_06.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS", RCTI
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157591
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS", MNC TV
-http://aflaxtv.xyz:8080/F33848/cbd9779b/165054
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", Moji
-http://aflaxtv.xyz:8080/F33848/cbd9779b/298550
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_sctv.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", SCTV
-http://aflaxtv.xyz:8080/F33848/cbd9779b/162141
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_indosiar.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", Indosiar
-http://aflaxtv.xyz:8080/F33848/cbd9779b/162138
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_inews.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", INews
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157579
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/imageCir_GTV-180x180_2025_11_06_13_07_56.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS", GTV
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157578
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvone.png" group-title="SHAREEXT@ INDONESIA鈥PORTS", TV ONE
-http://aflaxtv.xyz:8080/F33848/cbd9779b/266808
-
-
-#EXTINF:-1 tvg-id="SPOTV.2.id" tvg-name="SPOTV2" tvg-logo="https://mimipipi22.github.io/logo/sports/spotv2.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS",SPOTV 2 (V+) 
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8
-
-#EXTINF:-1 tvg-id="Soccer.Channel.id" tvg-name="Soccer Channel" tvg-logo="https://mimipipi22.github.io/logo/sports/soccer.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS",SOCCER CHANNEL (V+)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8
-
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Sportstars.id" tvg-name="Sportstars 1" tvg-logo="https://mimipipi22.github.io/logo/sports/sportstars.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS",SPORTSTARS (v+)
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
-
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Sportstars.2.id" tvg-name="Sportstars 2" tvg-logo="https://mimipipi22.github.io/logo/sports/sportstars2.jpg" group-title="SHAREEXT@ INDONESIA鈥PORTS",SPORTSTARS 2 (v+)
-https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/8KVDsBJ/shareext-soccer-goldfly-logo.jpg" group-title="SHAREEXT@ FRANCE || SPORTS", RMC SPORTS 1 (FR)
 http://t365.in//0976265177/2034078588/165480
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/8KVDsBJ/shareext-soccer-goldfly-logo.jpg" group-title="SHAREEXT@ FRANCE || SPORTS", RMC SPORTS 2 (FR)
@@ -53,69 +10,140 @@ http://t365.in//0976265177/2034078588/165478
 http://t365.in//0976265177/2034078588/154371
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS",K sport 1 £
-http://46.165.212.87:25448/sCLdpLC6k4Ss/82dynnds/176
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS",k Sport 2 £
-http://46.165.212.87:25448/sCLdpLC6k4Ss/82dynnds/177
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS",K sport 3 £
-http://46.165.212.87:25448/sCLdpLC6k4Ss/82dynnds/178
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS",K sport 4 £
-http://46.165.212.87:25448/sCLdpLC6k4Ss/82dynnds/180
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",EUROSPORTS 1 (ISL)
+http://t365.in//0976265177/2034078588/33756
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",EUROSPORTS 2 (ISL)
+http://t365.in//0976265177/2034078588/33757
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 1 (ISL)
+http://t365.in//0976265177/2034078588/33748
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 2 (ISL)
+http://t365.in//0976265177/2034078588/33749
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 3 (ISL)
+http://t365.in//0976265177/2034078588/33750
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 4 (ISL)
+http://t365.in//0976265177/2034078588/33751
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 5 (ISL)
+http://t365.in//0976265177/2034078588/33752
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 5 STARS (ISL)
+http://t365.in//0976265177/2034078588/33753
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 5 PLUS (ISL)
+http://t365.in//0976265177/2034078588/33754
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ISRAEL || SPORTS",YES SPORTS 5 LIVE (ISL)
+http://t365.in//0976265177/2034078588/33755
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Arena Sport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/303997.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Arena Sport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/303998.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Arena Sport 4 HD (filex)
-https://filex.me:8443/live/1234567/7654321/303999.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Arena Sport 5 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304000.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: ART Sport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304001.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: ART Sport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304002.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: ART Sport 3 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304003.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: ART Sport 4 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304004.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: ART Sport 5 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304005.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Eurosport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304006.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Eurosport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304007.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Kujtesa Sport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304008.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Kujtesa Sport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304009.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Kujtesa Sport 3 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304010.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Kujtesa Sport 4 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304011.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304013.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304014.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 3 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304015.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 4 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304016.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 5 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304017.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 6 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304018.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport 7 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304019.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Supersport NEWS HD (filex)
-https://filex.me:8443/live/1234567/7654321/304020.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Tring Sport 1 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304021.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Tring Sport 2 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304022.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Tring Sport 3 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304023.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: Tring Sport 4 HD (filex)
-https://filex.me:8443/live/1234567/7654321/304024.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HH0TDQW/Shareext-Sports.jpg" group-title="SHAREEXT@ ALBANIAN || SPORTS", AL: RTSH Sport HD (filex)
-https://filex.me:8443/live/1234567/7654321/304012.ts
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", RTVSports (AF)
+http://t365.in//0976265177/2034078588/12228
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS WWE (AF)
+http://t365.in//0976265177/2034078588/29837
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS MAXIMO 1 (AF)
+http://t365.in//0976265177/2034078588/29834
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS PREMIER LEAGUE (AF)
+http://t365.in//0976265177/2034078588/29829
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS MotorSports (AF)
+http://t365.in//0976265177/2034078588/29827
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS youth league (AF)
+http://t365.in//0976265177/2034078588/29825
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS GRANDSTAND (AF)
+http://t365.in//0976265177/2034078588/29830
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", ESPN 2 (AF)
+http://t365.in//0976265177/2034078588/1201
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", TRACE SPORTSTAR
+http://t365.in//0976265177/2034078588/33380
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS PL (AF)
+http://t365.in//0976265177/2034078588/29832
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS LIGA (AF)
+http://t365.in//0976265177/2034078588/29833
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS ACTION (AF)
+http://t365.in//0976265177/2034078588/22601
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS cricket (AF)
+http://t365.in//0976265177/2034078588/22600
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", SS golf (AF)
+http://t365.in//0976265177/2034078588/29826
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ SPORTS 1 (AF)
+http://t365.in//0976265177/2034078588/154411
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ SPORTS 2 (AF)
+http://t365.in//0976265177/2034078588/30392
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ SPORTS 3 (AF)
+http://t365.in//0976265177/2034078588/30391
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ SPORTS 4 (AF)
+http://t365.in//0976265177/2034078588/30389
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ SPORTS 5 (AF)
+http://t365.in//0976265177/2034078588/154407
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", CANAL+ PREMIERLEAGUE (AF)
+http://t365.in//0976265177/2034078588/97366
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SHAREEXT@ AFRICAN || SPORTS", EUROSPORTS (AF)
+http://t365.in//0976265177/2034078588/154396
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", LFC (NZ)
+http://t365.in//0976265177/2034078588/122496
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 1 (NZ)
+http://t365.in//0976265177/2034078588/122505
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 2 (NZ)
+http://t365.in//0976265177/2034078588/122504
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 3 (NZ)
+http://t365.in//0976265177/2034078588/122503
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 4 (NZ)
+http://t365.in//0976265177/2034078588/122502
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 5 (NZ)
+http://t365.in//0976265177/2034078588/122501
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 6 (NZ)
+http://t365.in//0976265177/2034078588/122500
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 7 (NZ)
+http://t365.in//0976265177/2034078588/122499
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 8 (NZ)
+http://t365.in//0976265177/2034078588/122498
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS 9 (NZ)
+http://t365.in//0976265177/2034078588/122497
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", SKYSPORTS SELECT (NZ)
+http://t365.in//0976265177/2034078588/19168
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", NBA TV (NZ)
+http://t365.in//0976265177/2034078588/12613
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", MUTV (NZ)
+http://t365.in//0976265177/2034078588/12614
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2YspMjBW/shareext-logo-australia.png" group-title="SHAREEXT@ NZ & AUS || SPORTS", REDBULL TV (NZ)
+http://t365.in//0976265177/2034078588/12618
+
+
+
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", BOCK!TB (RUS)
+http://t365.in//0976265177/2034078588/29343
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", EUROSPORTS 1 (RUS)
+http://t365.in//0976265177/2034078588/3118
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", EUROSPORTS 2 (RUS)
+http://t365.in//0976265177/2034078588/3117
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", FIGHT BOX (RUS)
+http://t365.in//0976265177/2034078588/122520
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", KHL (RUS)
+http://t365.in//0976265177/2034078588/91844
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", MATCH! (RUS)
+http://t365.in//0976265177/2034078588/29782
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", MATCH!! 2 (RUS)
+http://t365.in//0976265177/2034078588/12643
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", ♏YTGON 1 (RUS)
+http://t365.in//0976265177/2034078588/29786
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", ♏YTGON 2 (RUS)
+http://t365.in//0976265177/2034078588/29780
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", ♏YTGON 3 (RUS)
+http://t365.in//0976265177/2034078588/29781
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", NrPA! (RUS)
+http://t365.in//0976265177/2034078588/29783
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", MATCH! STRANA (RUS)
+http://t365.in//0976265177/2034078588/29785
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", MATCH! ARENA (RUS)
+http://t365.in//0976265177/2034078588/3133
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", OKKO KNOP (RUS)
+http://t365.in//0976265177/2034078588/1513014
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", OKKO TYGON (RUS)
+http://t365.in//0976265177/2034078588/1513012
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", OKKO CNOP (RUS)
+http://t365.in//0976265177/2034078588/1513015
+#EXTINF:-1 group-title="SHAREEXT@RUSIA_Спортивні" tvg-logo="https://i.ibb.co.com/qJJrHJb/Rusia-Sport-Share-Ext.jpg", VIJU SPORT (RUS)
+http://t365.in//0976265177/2034078588/3119
+
+
+
+
