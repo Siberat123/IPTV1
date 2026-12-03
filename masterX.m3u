@@ -2581,8 +2581,10 @@ http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/889
 #EXTINF:-1 group-title="SPORTS MIX 2" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png",CANAL+ SPORT 6 (31.43.191.125)
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/158703
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SPORTS MIX 2",M+ LALIGA (darktv-pro)
-http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=239076&extension=ts
+#EXTINF:-1 group-title="SPORTS MIX 2",МАТЧ ПРЕМЬЕР (ttk)
+http://tv.ttk.mx:10000
+#EXTINF:-1 group-title="SPORTS MIX 2",МАТЧ (185.46.16.239)
+http://185.46.16.239:8000/Match_TV
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4K5b4Y/Share-Ext-Supersport.jpg" group-title="SPORTS MIX 2",SUPER SPORTS (darktv-pro)
 http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=425314&extension=ts
