@@ -2613,6 +2613,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="5STARS.il" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="SPORTS MIX 2",5 STARS (cdn-redge)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnSZjBpqX77w7zokKEnlNoWkkIgemFtQZSys5esFuofQ&s=10" group-title="SPORTS MIX 2",ONE 1 (cdn-redge)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://n-121-7.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNzYKvzsOKtE6q6tRieDQhCJpbfDmouwbdNTm2ThSfQgQGfIuR" group-title="SPORTS MIX 2",ONE 2 (cdn-redge)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://n-121-7.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ONE2.HD.il" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="SPORTS MIX 2",ONE 2 (cdn-redge)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="SPORTS MIX 2",MGG TV (cdn-redge)
@@ -2665,9 +2671,9 @@ http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/9334/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qq8Sk5dt/ezgif-220cd37ec7619cae.png" group-title="SPORTS MIX 2",SKY SPORTS FOOTBALL (edmonst)
 http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/9289/index.m3u8
 
-#EXTINF:-1 tvg-name="TNA Wrestling" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/11e7c52e-a7fd-48f3-b4c4-9f25dd37c36b-width200-quality90.jpeg" group-title=""SPORTS MIX 2"",TNA WRESTLING (cloudfront)
+#EXTINF:-1 tvg-name="TNA Wrestling" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/11e7c52e-a7fd-48f3-b4c4-9f25dd37c36b-width200-quality90.jpeg" group-title="SPORTS MIX 2",TNA WRESTLING (cloudfront)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
-#EXTINF:-1 tvg-name="TNA Wrestling Channel" tvg-logo="https://imgcdn.powr-media.com/extend:1:ce/enlarge:1/resize:fit/w:80/h:45/gravity:ce/czM6Ly91bnJlZWxtZWRpYS9wcm9kL3Nwb3J0c3BsdXMvbG9nby82N2MyZGQxNC1kOGM3LTQ3ZmEtOTllNS00NTJmMjcxNWU0MDQ" group-title=""SPORTS MIX 2"",TNA WRESTLING (amagi)
+#EXTINF:-1 tvg-name="TNA Wrestling Channel" tvg-logo="https://imgcdn.powr-media.com/extend:1:ce/enlarge:1/resize:fit/w:80/h:45/gravity:ce/czM6Ly91bnJlZWxtZWRpYS9wcm9kL3Nwb3J0c3BsdXMvbG9nby82N2MyZGQxNC1kOGM3LTQ3ZmEtOTllNS00NTJmMjcxNWU0MDQ" group-title="SPORTS MIX 2",TNA WRESTLING (amagi)
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
 #
 #SPORTS MIX 2
