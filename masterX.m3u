@@ -1,9 +1,6 @@
 #EXTM3U
 
 
-
-
-
 #INDO NASIONAL
 #
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/Antv_%282009%29_%28Gray%29.svg/revision/latest?cb=20201019232803" group-title="INDO NASIONAL",ANTV (nextgenz)
@@ -31,6 +28,8 @@ https://astatv.karaa.web.id/api/s/10.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2d/Indosiar_Logo_Commercial_Break.png/revision/latest?cb=20231126124841" group-title="INDO NASIONAL",INDOSIAR (astatv)
 https://astatv.karaa.web.id/api/s/1053.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2d/Indosiar_Logo_Commercial_Break.png/revision/latest?cb=20231126124841" group-title="INDO NASIONAL",INDOSIAR (123.253.54.61)
+http://123.253.54.61:8000/hls/a52/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/MDTV_logo_%28Gray%29.svg/revision/latest?cb=20250226155202" group-title="INDO NASIONAL",MDTV (dens)
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -86,6 +85,8 @@ https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=8
 https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
+#EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/80/SCTV_Commercial_Break_%282004-2005%29.png/revision/latest/scale-to-width-down/1000?cb=20220503071322" group-title="INDO NASIONAL",SCTV (123.253.54.61)
+http://123.253.54.61:8000/hls/a00c/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Trans_7_2013_Iklan.svg/960px-Trans_7_2013_Iklan.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="INDO NASIONAL",TRANS 7 (cnnindonesia)
 #EXTVLCOPT:http-user-agent=lgadrm.mpdplayer/v1;(Linux; Android 16; id; tfjGCdW)
@@ -149,9 +150,6 @@ http://cdn.nng.cloudns.us/live/m3u8/id/3f58825fe229a8i.m3u8
 https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 #
 #INDO NASIONAL
-
-
-
 
 
 #INDO LOKAL
@@ -458,9 +456,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h203/index.m3u8
 #INDO LOKAL
 
 
-
-
-
 #INDO NEWS
 #
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -636,9 +631,6 @@ https://vidio.dopaminetv.my.id/vidio/19046/index.mpd
 #INDO NEWS
 
 
-
-
-
 #WORLD NEWS
 #
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/CNN_2014_white.svg/revision/latest?cb=20251028170819" group-title="WORLD NEWS",CNN (jmp2)
@@ -794,9 +786,6 @@ https://live.corusdigitaldev.com/groupa/live/b60d1d57-2851-4c29-bf5c-36feed988e5
 #WORLD NEWS
 
 
-
-
-
 #WORLD CHANNELS
 #
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZtqgc5Y/rtm-tv-1-my.png" group-title="WORLD CHANNELS",MY: RTM TV 1 (cloudfront)
@@ -878,13 +867,8 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/ITV1_logo_%282022%29.svg/960px-ITV1_logo_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20241022192006" group-title="WORLD CHANNELS",UK: ITV 1 (b-cdn)
 https://mngbcg.b-cdn.net/iTV/index.m3u8
-
 #
-
 #WORLD CHANNELS
-
-
-
 
 
 #DOCUMENTARY
@@ -1074,12 +1058,8 @@ https://tglmp02.akamaized.net/out/v1/bfc935c481794151afce58d9f764627e/manifest.m
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YSRFhBRB/ezgif-3-f137a3918c.png" group-title="DOCUMENTARY",Nhk World Japan Landscape (nhkworld)
 https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
-
 #
 #DOCUMENTARY
-
-
-
 
 
 #MOVIES & SHOWS
@@ -1258,9 +1238,6 @@ http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #MOVIES & SHOWS
 
 
-
-
-
 #SPORTS MIX 1
 #
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/TV_2_Sport_Logo_2019.svg/960px-TV_2_Sport_Logo_2019.svg.png?_=20230325193745" group-title="SPORTS MIX 1",2TV SPORT (cdn.xsg)
@@ -1340,36 +1317,6 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.prod.website-files.com/63a327f073bbfd0ed01684d8/63a327f073bbfde7f7168a29_BTV%20Sports%20Logo.svg" group-title="SPORTS MIX 1",BAHRAIN SPORTS 2 (streamlock)
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_1.png" group-title="SPORTS MIX 1",BEIN SPORTS 1 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/56655.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="SPORTS MIX 1",BEIN SPORTS 2 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/56654.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_3.png" group-title="SPORTS MIX 1",BEIN SPORTS 3 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/56653.ts
-
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_1.png" group-title="SPORTS MIX 1",BEIN SPORTS 1 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551241.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2.png" group-title="SPORTS MIX 1",BEIN SPORTS 2 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/27897.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_3.png" group-title="SPORTS MIX 1",BEIN SPORTS 3 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551294.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_4.png" group-title="SPORTS MIX 1",BEIN SPORTS 4 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551275.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_5.png" group-title="SPORTS MIX 1",BEIN SPORTS 5 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551276.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_6.png" group-title="SPORTS MIX 1",BEIN SPORTS 6 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551277.ts
-EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_7.png" group-title="SPORTS MIX 1",BEIN SPORTS 7 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551278.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_8.png" group-title="SPORTS MIX 1",BEIN SPORTS 8 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551279.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="SPORTS MIX 1",BEIN SPORTS 9 (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/551280.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_NEWS1.png" group-title="SPORTS MIX 1",BEIN SPORTS NEWS (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/552087.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_GLOBAL.png" group-title="SPORTS MIX 1",BEIN SPORTS GLOBAL (candycrushfree)
-http://candycrushfree.com:80/live/PZ67V9J8LJ86DLP/VJC5iXQ6vu/331736.ts
 
 #EXTINF:-1 tvg-id="beIN Sports 1 (Vision+)" tvg-name="beIN Sports 1 (Vision+)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BeIN_Sports_1_logo.svg/960px-BeIN_Sports_1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260620221000" group-title="SPORTS MIX 1",BEIN SPORTS 1 (Vision+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -1473,7 +1420,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 #EXTINF:-1 group-title="SPORTS MIX 1" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/62/CCTV5%2B_logo.png/revision/latest/scale-to-width-down/1000?cb=20220226104639&path-prefix=vi",CCTV FOOTBALL (63.141.230.178)
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
-
 
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/3/30/20220125154916%21Claro_Sports_logo.svg/120px-Claro_Sports_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",ČLARO SPORTS (pelusa)
 http://play.pelusa.online:8080/live/AOrtiz/6ndLaJp2qG6K/31317.ts
@@ -2202,9 +2148,6 @@ https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
 #SPORTS MIX 1
 
 
-
-
-
 #SPORTS MIX 2
 #
 #EXTINF:-1 tvg-logo="" group-title="SPORTS MIX 2",BEIN SPORTS 1 (27.124.71.27)
@@ -2312,7 +2255,6 @@ http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1415320.ts
 http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1415321.ts
 #EXTINF:-1 tvg-logo="https://bakhresa.com/wp-content/uploads/2022/02/azam-digital-01.png" group-title="SPORTS MIX 2",AZAM SPORTS 3 (fhvpnw)
 http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1415322.ts
-
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/cwxvau1592206077.png" group-title="SPORTS MIX 2",SUPER SPORT 1 (46.165.212.87)
 http://46.165.212.87:25448/sCLdpLC6k4Ss/82dynnds/90
@@ -2663,7 +2605,6 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=072eeb02f6744f838fcc8f0ef36b312e:b797c12f2dd64728aae23fd3c8ef275c
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/109/109.mpd
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRxgLhWT/ezgif-421d49f0a70b777e.png" group-title="SPORTS MIX 2",SKY SPORTS PREMIER LEAGUE (edmonst)
 http://6e4d1ed1.edmonst.net/iptv/ZLRHFYSV5TCUS5FYPSPUR29F/9334/index.m3u8
