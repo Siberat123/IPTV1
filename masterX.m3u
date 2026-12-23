@@ -1344,7 +1344,7 @@ https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/12b1b2de9b3b40389cdb65c61e899848/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/CBS_Sports_1981.svg/250px-CBS_Sports_1981.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CBS SPORTS (jmp2)
-https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2023/09/image003-345x288.png",CBS GOLAZO NETWORK (jmp2)
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 
@@ -1521,6 +1521,10 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/59o8o81649341463.png" group-title="SPORTS MIX 1",NOVA SPORT 4 (vexiumis)
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/31571/index.m3u8
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/59o8o81649341463.png" group-title="SPORTS MIX 1",NOVA SPORT 5 (185.188.188.234)
+http://185.188.188.234/NovaSport5/index.m3u8
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/59o8o81649341463.png" group-title="SPORTS MIX 1",NOVA SPORT 6 (185.188.188.234)
+http://185.188.188.233/NovaSport6/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GJVSFNt/oman.png" group-title="SPORTS MIX 1",OMAN SPORT (mgmlcdn)
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
@@ -1620,6 +1624,8 @@ https://59nyq4a2lwap-hls-live.mariatvcdn.it/tvlsport/79d485442e700b9ae37c4344c13
 
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Stadium_%28sports_network%29_logo.svg/960px-Stadium_%28sports_network%29_logo.svg.png",STADIUM (global)
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Stadium_%28sports_network%29_logo.svg/960px-Stadium_%28sports_network%29_logo.svg.png",STADIUM (global)
+https://wurl120sports.global.transmit.live/hls/6863f426233e6604b8b45832/v1/stadium_gracenote/lg_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/54/Star-Sports-1-Kannada.jpg/revision/latest?cb=20240314075958" group-title="SPORTS MIX 1",STAR SPORTS SELECT 1 (diamondtv)
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
@@ -1634,6 +1640,8 @@ https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 
 #EXTINF:-1 group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/960px-Telemundo_logo_2018.svg.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TELEMUNDO (akamaized)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Telemundo_Deportes_2022_vector_logo_horizontal.svg/960px-Telemundo_Deportes_2022_vector_logo_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240301024553",TELEMUNDO DEPORTES AHORA (cloudfront)
+https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Telemundo_Deportes_2022_vector_logo_horizontal.svg/960px-Telemundo_Deportes_2022_vector_logo_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240301024553",TELEMUNDO DEPORTES AHORA (cloudfront)
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.caid=telemundodeportesahora_linear&ads.csid=xumo_[PLATFORM]_telemundodeportesahora_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=es&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.channelId=99951459&ads._fw_ifa_type=[IFA_TYPE]
 #EXTINF:-1 tvg-id="" group-title="SPORTS MIX 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Telemundo_Deportes_2022_vector_logo_horizontal.svg/960px-Telemundo_Deportes_2022_vector_logo_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240301024553",TELEMUNDO DEPORTES AHORA (cloudfront)
@@ -2059,3 +2067,104 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
 #
 #SPORTS MIX 2
+
+
+#SPORTS MIX 3
+#
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 1 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 2 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 3 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 4 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 5 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 6 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 7 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 8 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Bein Sports 9 (omxx)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Sports Illustrated (localnow)
+https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/dist/localnow/235/hls/master/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n4=content_name&ads.v4=Sports%20Illustrated%20TV&ads.n21=content_producer_name&ads.v21=Navio%20Networks%20INC&ads.n22=app_version&ads.v22=0.0.0&ads.n23=dnt&ads.v23=&ads.n24=h&ads.v24=1080&ads.n25=content_livestream&ads.v25=1&ads.n26=gpp&ads.v26=DBABzw%7E1YYY%7EBVQVAAAAAAGA.YA&ads.n27=content_custom_1_param&ads.v27=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n28=ua&ads.v28=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F153.0.0.0%20Safari%2F537.36&ads.n29=ifa_type&ads.v29=&ads.n30=channel_genre&ads.v30=Sports&ads.n31=channel_language&ads.v31=en&ads.n32=gpp_sid&ads.v32=6%2C7&ads.n33=did&ads.v33=&ads.n34=channel_rating&ads.v34=TV-PG&ads.n35=us_privacy&ads.v35=1YYY&ads.n36=content_provider&ads.v36=sports-illustrated&ads.n37=app_bundle&ads.v37=web.localnow&ads.n38=app_name&ads.v38=&ads.n39=device_type&ads.v39=&ads.n40=channel_brand_id&ads.v40=AMDB013682&ads.n41=channel_name&ads.v41=Sports%20Illustrated%20TV&ads.n42=channel_company_id&ads.v42=AMDP500508&ads.n43=content_type&ads.v43=channel&ads.n44=device_model&ads.v44=&ads.n45=channel_title&ads.v45=Sports%20Illustrated%20TV&ads.n46=content_custom_2_param&ads.v46=AMDB013682&ads.n47=device_make&ads.v47=&ads.n48=content_custom_3_param&ads.v48=channel&ads.n49=network_name&ads.v49=sports-illustrated&ads.n50=pos&ads.v50=midroll&ads.n51=channel_id&ads.v51=CC63F1D9-7CF2-41EB-B97D-984C1320E32B&ads.n52=channel_ext_id&ads.v52=&ads.n53=channel_corp&ads.v53=Navio%20Networks%20INC&ads.n54=url&ads.v54=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fsports-illustrated-tv&ads.n55=app_store_url&ads.v55=&ads.n56=ip&ads.v56=104.131.179.21&ads.n57=w&ads.v57=1920&ads.n58=cust_devicename&ads.v58=desktop_web
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Prima Sport (rpprod)
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+
+#EXTINF:-1 group-title="SPORTS MIX 3",M4 Sport (88.212.7.14)
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Arena4 (88.212.7.14)
+http://88.212.7.14/live/arena4/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Spiler 1 (88.212.7.14)
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Spiler 2 (88.212.7.14)
+http://88.212.7.14/live/spiler2/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN Premium (186.33.40.97)
+http://186.33.40.97:8789/play/22
+
+#EXTINF:-1 group-title="SPORTS MIX 3",TNT Sports Premium (190.93.224.42)
+http://190.93.224.42/TNT-SPORTS-2/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Canal 11 (cloudfront)
+https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Canal 11 (50.7.120.34)
+http://50.7.120.34:8080/CANAL_11/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 1 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 2 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_2/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 3 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_3/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 4 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_4/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 5 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_5/index.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 6 (nxtv)
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 1 (moderntv)
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ESPN/40-ll-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN2_stream_et&_cdn_session=3534410893&_cdn_token=1884d58e6acae25ab3c3c096cc4b3cefd5a2bc39
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 2 (moderntv)
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ESPN2/40-ll-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESNP_stream_zq&_cdn_session=3534411101&_cdn_token=ee00dd3a3222822b3858d31e6d5f06f9d4e6ee54
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 3 (moderntv)
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ESPN3/40-ll-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN3_stream_yi&_cdn_session=3534411405&_cdn_token=85d83da943d5b336577e79d59a5d1633b7776e67
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 4 (moderntv)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN4/40-ll-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN4_stream_jg&_cdn_session=3534411533&_cdn_token=6756f5b914b973227dc69f3c77cadf4418d4290f
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 5 (moderntv)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN5/40-ll-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN5_stream_t7&_cdn_session=3534411813&_cdn_token=e90396c923b38a788fe7cdbfadd84c1e077110dc
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 6 (moderntv)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN6/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN6_stream_0n&_cdn_session=3534412037&_cdn_token=838a4c3501f854001a1b2a14cd50ec8a07f2121f
+#EXTINF:-1 group-title="SPORTS MIX 3",ESPN 7 (moderntv)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/ESPN7/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DESPN7_stream_hu&_cdn_session=3534412477&_cdn_token=f1651ec4d9fe391d3c2fb7239c904ce251c247fa
+
+#EXTINF:-1 group-title="SPORTS MIX 3",TVP Sport (91.226.96.110)
+http://91.226.96.110:5555/tvpsport/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",RAI Sport (kazmazpaz)
+http://233d3515.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/19106/manifest.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Sport Italia Solo Calcio (b-cdn)
+https://origin-004.b-cdn.net/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Sport Italia Solo Calcio (amagi)
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",Sport Italia (samsungtv)
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-wg4eophtzml6o.m3u8
+#EXTINF:-1 group-title="SPORTS MIX 3",Sport Italia Primavera (b-cdn)
+https://origin-004.b-cdn.net/sportitalia/silive24_abr/playlist.m3u8
+
+#EXTINF:-1 group-title="SPORTS MIX 3",ORF Sport (ors)
+https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+#
+#SPORTS MIX 3
