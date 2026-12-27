@@ -1,0 +1,74 @@
+#EXTM3U
+
+
+
+
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 1 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/841
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 2 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/842
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 3 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/843
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 4 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/844
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 5 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/845
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 6 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/846
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS 7 AR
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/847
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS PREMIUM 1
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/853
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS PREMIUM 2
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/854
+#EXTINF:-1 group-title="🔴  || TIVI OLAHRAGA" tvg-logo="https://imgur.com/1AkGtyl.png" tvg-id="",BEIN SPORTS PREMIUM 3
+http://31.43.191.125:8080/vip6731767725659/5b29aaae7e01/855
+
+
+
+#EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/kompastv.png?raw=true" group-title="Indonesia",Kompas TV 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
+https://ythls-v2.onrender.com/channel/UC5BMIWZe9isJXLZZWPWvBlg.m3u8
+
+#EXTINF:-1 tvg-id="RRINet.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/rrinet.png?raw=true" group-title="Indonesia",RRI Net
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://public-streaming.rri.co.id/memfs/b3169f10-7846-496c-a186-698ea5ddd310.m3u8
+
+#EXTINF:-1 tvg-id="RRINet.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/RRI_NET_2023.svg/960px-RRI_NET_2023.svg.png" group-title="Undefined",RRI Net (1080p)
+https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8
+
+#EXTINF:-1 tvg-id="BiznetAdventure.id@SD" tvg-logo="https://i.imgur.com/ZREy4zM.png" group-title="Undefined",Biznet Adventure (1080p)
+http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BiznetKids.id@SD" tvg-logo="https://i.imgur.com/J5QNqJ0.png" group-title="Kids",Biznet Kids (1080p)
+http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
+#EXTINF:-1 tvg-id="BiznetLifestyle.id@SD" tvg-logo="https://i.imgur.com/XqUfQKA.png" group-title="Lifestyle",Biznet Lifestyle (1080p)
+http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
+
+
+#EXTINF:-1 tvg-id="GTV.id@HD" tvg-logo="https://i.imgur.com/jjuKnYs.png" group-title="General",GTV (Indonesia) HD (1080p)
+http://202.150.172.59/GTVHD/index.m3u8
+
+#EXTINF:-1 tvg-id="Indosiar.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png" group-title="General",Indosiar HD (1080p)
+http://202.150.172.59/Indosiar/index.m3u8
+
+#EXTINF:-1 tvg-id="MBGTV.id@FHD" tvg-logo="https://i.imgur.com/t7GsFJN.jpeg" group-title="Legislative",MBG TV (1080p)
+https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="RCTI.id@HD" tvg-logo="https://i.imgur.com/iLFx8ia.png" group-title="General",RCTI HD (1080p)
+http://202.150.172.59/RCTIHD/index.m3u8
+
+
+#EXTINF:-1 tvg-id="SCTV.id@SD" tvg-logo="https://i.imgur.com/EMmOvnQ.png" group-title="General",SCTV
+http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="TVRParlemen.id@SD" tvg-logo="https://i.imgur.com/2XYpmHL.png" group-title="Legislative",TVR Parlemen (720p) [Not 24/7]
+http://103.18.181.69:1935/golive/livestream/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="Indosiar.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png" group-title="Indonesia",Indosiar HD (1080p)
+http://202.150.172.59/Indosiar/index.m3u8
+
+
