@@ -2234,5 +2234,8 @@ http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959389&exte
 #EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="SPORTS MIX 3",DAZN 5 (light-ott)
 http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959393&extension=ts&play_token=AtbMrdCiFY
 
+#EXTINF:-1 group-title="SPORTS MIX 3" tvg-logo="https://imgur.com/nsCdYjc.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",Persib Bandung vs PSIM Yogyakarta
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
 #
 #SPORTS MIX 3
